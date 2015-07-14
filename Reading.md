@@ -16,11 +16,16 @@ Machine Learning Research, 2010.
 
 ##Tripartite graph
 
++ Linhong Zhu, Aram Galstyan, James Cheng, Kristina Lerman:
+Tripartite graph clustering for dynamic sentiment analysis on social media. SIGMOD Conference 2014
+
++ Chris Ding, Tao Li, and Dingding Wang. 2009. Label Propagation on K-partite Graphs.
+
+
 ##Incremental learning
 
 ##Co-training
 
 ##Optimization algorithms
-
 
 
