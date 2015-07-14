@@ -7,10 +7,10 @@
 + Blum, J. D. Lafferty, M. R. Rwebangira, and R. Reddy. Semi-supervised learning using
 randomized mincuts. In International Conference on Machine Learning (ICML), 2004.
 
-+D. Zhou, O. Bousquet, T. N. Lal, J. Weston, and B. Schölkopf. Learning with local and global
++ D. Zhou, O. Bousquet, T. N. Lal, J. Weston, and B. Schölkopf. Learning with local and global
 consistency.
 
-+A. Subramanya and J. Bilmes. Semi-supervised learning with measure propagation. Journal of
++ A. Subramanya and J. Bilmes. Semi-supervised learning with measure propagation. Journal of
 Machine Learning Research, 2010.
 
 
