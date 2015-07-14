@@ -3,15 +3,15 @@
 ##Graph-based semi-supervised learning
 
 + Semi-Supervised Learning Using Gaussian Fields and Harmonic Functions (2003)
-< @INPROCEEDINGS{Zhu03semi-supervisedlearning,
-    author = {Xiaojin Zhu and Zoubin Ghahramani and John Lafferty},
-    title = {Semi-Supervised Learning Using Gaussian Fields and Harmonic Functions},
-    booktitle = {ICML Conference},
-    year = {2003},
-    pages = {912--919}
-}
->
 
++ Blum, J. D. Lafferty, M. R. Rwebangira, and R. Reddy. Semi-supervised learning using
+randomized mincuts. In International Conference on Machine Learning (ICML), 2004.
+
++D. Zhou, O. Bousquet, T. N. Lal, J. Weston, and B. Schölkopf. Learning with local and global
+consistency.
+
++A. Subramanya and J. Bilmes. Semi-supervised learning with measure propagation. Journal of
+Machine Learning Research, 2010.
 
 
 ##Tripartite graph
