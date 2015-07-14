@@ -4,7 +4,7 @@
 
 ##Tripartite graph
 
-##incremental learning
+##Incremental learning
 
 ##Co-training
 
