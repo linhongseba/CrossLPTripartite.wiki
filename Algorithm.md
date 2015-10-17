@@ -1,6 +1,7 @@
 Additive Rule Pseudo code
 
 ``
+    
     1. Initialize Y and B
 
     2. Let Ytemp=Y;
@@ -19,9 +20,10 @@ Additive Rule Pseudo code
 
     9:           Y(u)=max (Ytemp(u), 10^-9); //Y is the projection of Ytemp(u)
 
-   10:          Ytemp(u)=Y(u)+(a_r-1)/a_{r+1}*(Y(u)-Y(u)old)
+    10:          Ytemp(u)=Y(u)+(a_r-1)/a_{r+1}*(Y(u)-Y(u)old)
 
-   11: Until converges
+    11: Until converges
 
-   12: Normalize Y into L-1 Norm
+    12: Normalize Y into L-1 Norm
+
 "
