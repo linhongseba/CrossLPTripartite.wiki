@@ -1,17 +1,29 @@
 Additive Rule Pseudo code
 
-`1. Initialize Y and B
- 2. Let Ytemp=Y;
- 3. Repeat
- 4:      update A_t for each type t, L_t=||A_t||_F
- 5:      update B_{tt'} for each t'>t
- 6:      for each vertex u in V
- 7:           update Ytemp(u) with:
-              Ytemp(u)=Ytemp(u)+1/L*(Yleft-Yright);
- 8:           Y(u)old=Y(u)
- 9:           Y(u)=max (Ytemp(u), 10^-9); //Y is the projection of Ytemp(u)
- 10:          Ytemp(u)=Y(u)+(a_r-1)/a_{r+1}*(Y(u)-Y(u)old)
- 11: Until converges
- 12: Normalize Y into L-1 Norm
+``
+ 1. Initialize Y and B
 
-`
+ 2. Let Ytemp=Y;
+
+ 3. Repeat
+
+ 4:      update A_t for each type t, L_t=||A_t||_F
+
+ 5:      update B_{tt'} for each t'>t
+
+ 6:      for each vertex u in V
+
+ 7:           update Ytemp(u) with:
+
+              Ytemp(u)=Ytemp(u)+1/L*(Yleft-Yright);
+
+ 8:           Y(u)old=Y(u)
+
+ 9:           Y(u)=max (Ytemp(u), 10^-9); //Y is the projection of Ytemp(u)
+
+ 10:          Ytemp(u)=Y(u)+(a_r-1)/a_{r+1}*(Y(u)-Y(u)old)
+
+ 11: Until converges
+
+ 12: Normalize Y into L-1 Norm
+"
