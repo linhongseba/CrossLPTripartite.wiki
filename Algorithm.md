@@ -8,13 +8,14 @@ Additive Rule Pseudo code
 
     3. Repeat
 
-    4:      update A_t for each type t, L_t=||A_t||_F
+    4:      update A_t for each type t, L_t=||A_t||_F (A_t is computed based on Ytemp)
 
     5:      update B_{tt'} for each t'>t
 
     6:      for each vertex u in V
 
     7:           update Ytemp(u) with: Ytemp(u)=Ytemp(u)+1/L*(Yleft-Yright);
+                 //Yleft and Yright is computed based on Ytemp(u) too, not Y(u)
 
     8:           Y(u)old=Y(u)
 
@@ -25,5 +26,6 @@ Additive Rule Pseudo code
     11: Until converges
 
     12: Normalize Y into L-1 Norm
+    13: Return Y and B
 
 "
