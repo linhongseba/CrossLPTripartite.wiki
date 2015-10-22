@@ -39,8 +39,11 @@ Additive Rule Pseudo code
 Bugs in DBright/DBdown:
  in line 72--75 in additive.java
         for(Vertex u:cand){
+
             dBright.get(u.getType()).add_assign(
+
                 u.getLabel().times(u.getLabel().transpose()));
+
         }
 
 It is not correct, The correct implementation:
