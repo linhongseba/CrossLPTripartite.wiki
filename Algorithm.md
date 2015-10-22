@@ -48,6 +48,8 @@ Bugs in DBright/DBdown:
 
 It is not correct, The correct implementation:
 assume Y is a matrix with n times k
+
+
 for each vertex u
 
     for each i=1 to k
