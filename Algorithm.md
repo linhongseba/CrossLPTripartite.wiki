@@ -50,13 +50,15 @@ It is not correct, The correct implementation:
 assume Y is a matrix with n times k
 
 
-   `for each vertex u
+   `
+for each vertex u
 
        for each i=1 to k
 
            for each j=1 to k
 
-               dBright.get(u.getType())[i][j]+=Y(u,i)*Y(u,j);`
+               dBright.get(u.getType())[i][j]+=Y(u,i)*Y(u,j);
+`
 
 
 
